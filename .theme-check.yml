@@ -1,0 +1,10 @@
+# All-in-one package: snippets rendered by section/block; variables passed at render; optional locale.
+extends: theme-check:recommended
+TranslationKeyExists:
+  enabled: false
+UnusedSnippet:
+  enabled: false
+OrphanedSnippet:
+  enabled: false
+UndefinedObject:
+  enabled: false
